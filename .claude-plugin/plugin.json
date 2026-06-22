@@ -1,0 +1,12 @@
+{
+  "name": "summary",
+  "displayName": "주식 뉴스 Summary",
+  "version": "1.0.0",
+  "description": "매일 아침 주식 뉴스를 자동 검색·요약하여 팀 공유용 레포트를 생성하는 플러그인. 자율 검색(summary)과 URL 기반 요약(stock-news-summary) 두 가지 모드를 제공함.",
+  "author": {
+    "name": "Summary Team",
+    "email": "sensehhk@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["주식", "뉴스", "요약", "stock", "news", "summary", "briefing"]
+}

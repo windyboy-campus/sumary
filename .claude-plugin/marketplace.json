@@ -1,0 +1,18 @@
+{
+  "name": "summary-marketplace",
+  "owner": {
+    "name": "Summary Team",
+    "email": "sensehhk@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "summary",
+      "source": "..",
+      "description": "매일 아침 주식 뉴스를 자동 검색·요약하여 팀 공유용 레포트를 생성하는 플러그인",
+      "version": "1.0.0",
+      "author": {
+        "name": "Summary Team"
+      }
+    }
+  ]
+}
